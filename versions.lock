@@ -120,9 +120,9 @@ com.palantir.safe-logging:preconditions-assertj:3.22.0 (1 constraints: 3c05413b)
 
 com.palantir.tokens:auth-tokens:4.14.0 (1 constraints: 2110a2a9)
 
-com.palantir.tritium:tritium-ids:0.145.0 (1 constraints: fe0f9aa6)
+com.palantir.tritium:tritium-ids:0.146.0 (1 constraints: fe0f9aa6)
 
-com.palantir.tritium:tritium-registry:0.145.0 (1 constraints: b01c4cc1)
+com.palantir.tritium:tritium-registry:0.146.0 (1 constraints: b01c4cc1)
 
 com.spotify.dataenum:dataenum:1.4.1 (1 constraints: 0805fd35)
 
