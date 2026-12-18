@@ -76,9 +76,9 @@ org.wildfly.common:wildfly-common:1.5.4.Final (2 constraints: 741cfbf1)
 
 [Test dependencies]
 
-ch.qos.logback:logback-classic:1.6.9 (1 constraints: 12050b36)
+ch.qos.logback:logback-classic:1.6.10 (1 constraints: 3a053d3b)
 
-ch.qos.logback:logback-core:1.6.9 (1 constraints: 110d111d)
+ch.qos.logback:logback-core:1.6.10 (1 constraints: 390d422a)
 
 com.fasterxml.jackson.core:jackson-annotations:2.22 (11 constraints: 10d57410)
 
